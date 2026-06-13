@@ -3,6 +3,10 @@
 💻 **Python Developer | Debugging & Security Tools | Streamlit Apps**
 📍 Hyderabad, Telangana, India
 
+## 🌐 Live Portfolio
+
+[View Portfolio](https://kasbe-sai-portfolio-3rifyzeqbjiniunafnpu87.streamlit.app/)
+
 I am a Computer Science student interested in building practical software using Python.
 My focus areas include **security tools, debugging utilities, and web applications**.
 
